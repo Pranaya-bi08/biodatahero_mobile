@@ -1,0 +1,136 @@
+[
+    {
+        "Hero" : "Arlot",
+        "Role" : "Fighter",
+        "Gaya_bermain" : "Arlott adalah hero dengan skill dash dan crowd control",
+        "Skill 1" : {
+            "Skill" : "Dauntless Strike",
+            "Deskripsi skill": "Mengayunkan tombaknya ke depan, memberikan 200 (+60% total serangan fisik) kerusakan memberikanefek stun. " 
+        },
+
+        "Skill 2" : {
+            "Skill" : "Vengeance",
+            "Deskripsi Skill" : "Memberikan 135 (+60% Total serangan fisik) kerusakan fisik (skill ini tidak dapat dihentikan saat bergerak)."
+        },
+
+        "Skill 3" : {
+        "Skill" : "Final Slash",
+        "Deskripsi Skill" : "Membelah musuh didepannya, membrikan 400 (+80% Total serangan fisik) kerusakan fisik kepada target diarea tersebut sambil mendorong mereka ke ujung area jangkauan."
+        },
+
+        "Counter hero" : [
+            "Thamuz",
+            "Freddrin"
+        ]
+
+    },
+    {
+            "hero 2" : "Freddrin",
+        "role" : "Jungle",
+        "Gaya bermain" : "Tahan banting, sustain tinggi, cocok untuk buka war dan bertarung lama di depan",
+        "Skill 1" : {
+            "Skill" : "Piercing Strike",
+            "Deskripsi Skill" : "Menusuk pedangnya ke arah target, memberikan 125 (+7% total hp) (+120% serangan fisik ekstra) kerusakan fisik kepada musuh yang terkena dan memperlambat mereka sebesar 30% selama 2 detik."
+        },
+
+        "Skill 2" : {
+            "Skill" : "Brave assault",
+            "Deskripsi Skill" : "Fredrin melesat ke arah target, memberikan 140 (+80% serangan fisik ekstra) kerusakan fisik ke musuh non-minion pertama yang terkena."
+        },
+
+        "Skill 3" : {
+            "Skill" : "Energy Eruption",
+            "Deskripsi Skill" : "Memberikan 210 (+100% seranagan fisik) kerusakan fisik kepada musuh disekitar dan mengejek mereka selama 1 detik."
+        },
+
+        "Skill 4" : {
+            "Skill" : "Appraiser's Wrath",
+            "Deskripsi Skill" : "Fredrinn membanting pedangnya ke arah target (skill ini hanya dapat diganggu oleh Suppression), memberikan 600 ditambah 21% darikepada musuh di area berbentuk kipas setelah penundaan singkat. Musuh di tengah area menerima 175% kerusakan. Skill ini menggandakan rasio konversi berdasarkan kerusakan yang diberikan kepada hero musuh dari skill yang tersimpan"
+        },
+
+        "Counter hero" : [
+            "karrie",
+            "Lesley"
+        ]
+            
+
+    },    
+
+    {
+        "Hero" : "Lesley",
+        "Role" : "Marksman, Assassin",
+        "Gaya bermain" : "Jaga jarak, incar musuh tipis, manfaatkan semak dan map awarenes.",
+
+        "Skill 1" : {
+            "Skill" : "Master of Camouflage",
+            "Deskripsi Skill" : "Lesley memasuki kondisi Kamuflase, memperoleh Regen Energi ganda, 40% Kecepatan Gerak ekstra, dan 85 Serangan Fisik ekstra."
+        },
+
+        "Skill 2" : {
+            "Skill" : "Tactical Grenade",
+            "Deskripsi Skill" : "Lesley melempar granat taktis ke arah target sambil melompat mundur sedikit, memberikan 150 (+50% Total Physical Attack)"
+        },
+
+        "Skill 3" : {
+            "Skill" : "",
+            "Deskripsi Skill" : "Lesley mengunci target hero musuh dan menembakkan 4 Fatal Bullet secara berurutan, masing-masing memberikan physical damage 250 (+80% Extra Physical Attack)"
+        },
+
+        "Counter hero" : [
+            "Ling",
+            "lancelot"
+        ]
+    },
+
+    {
+        "Hero" : "Khaleed",
+        "Role" : "Fighter, tank",
+        "Gaya bermain" : "Spam skill 1 untuk poke, gunakan pasif untuk sustain, dan manfaatkan ulti untuk inisiasi atau zoning saat team fight. Cocok untuk pemain yang suka gaya tahan-lama + crowd control",
+
+        "Skill 1" : {
+            "Skill" : "Desert tornado",
+            "Deskripsi Skill" : "Mengayunkan scimitarnya, memberikan 200 (+140% total serangan fisik) kerusakan fisik kepada musuh di area tersebut dan menarik mereka ke arahnya."
+        },
+
+        "Skill 2" : {
+            "Skill" : "Quicksand guard",
+            "Deskripsi Skill" : "Khaleed melindungi dirinya dengan kekuatan pasir hisap, memulihkan 60 ditambah 5% dari HP yang hilang dan 10 setiap 0,5 detik, mengurangi kerusakan yang diterima sebesar 25% hingga 4 detik"
+        },
+
+        "Skill 3" : {
+            "Skill" : "Raging sandstrom",
+            "Deskripsi Skill" : "Khaleed mengendarai badai pasir dan menyerang ke lokasi yang ditentukan, memberikan 100 (+50% total serangan fisik)"
+        },
+
+        "Counter hero" : [
+            "Xborg",
+            "chou"
+        ]
+    },
+
+    {
+        "Hero" : "Cici",
+        "Role" : "Fighter",
+        "Gaya bermain":"Spam skill 1 untuk poke dan zoning, dash untuk reposition atau mengejar, dan aktifkan ulti saat masuk team fight. Cocok dimainkan agresif sebagai offlaner atau roamer semi-damage.",
+
+        "Skill 1" : {
+            "Skill" : "Yoyo blitz",
+            "Deskripsi Skill" : "menggunakan yoyo untuk menyerang musuh terdekat dalam jangkauan secara terus menerus"
+        },
+
+        "Skill 2" : {
+            "Skill" : "bounyant bounce",
+            "Deskripsi Skill" : "cici meloncat ke lawan"
+        },
+
+        "Skill 3" : {
+            "Skill" : "Curtain Call",
+            "Deskripsi Skill" : "Cici melempar yoyo ke hero musuh dan target dan menghubungkan dengan hero musuh terdekat lainnya, memberikan 100 (+10% total physical attack) physical damage, memperlambat mereka sebesar 30%, dan menarik mereka bersama selama 4 detik."
+        },
+
+        "Counter hero" : [
+            "Saber",
+            "Kaja"
+        ]
+    }
+]
